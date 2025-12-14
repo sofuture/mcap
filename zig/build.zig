@@ -94,6 +94,13 @@ pub fn build(b: *std.Build) void {
         "test/records_test.zig",
         "test/reader_test.zig",
         "test/writer_test.zig",
+        "test/compression_test.zig",
+        "test/attachment_metadata_test.zig",
+        "test/schema_error_test.zig",
+        "test/chunk_determinism_test.zig",
+        "test/crc_test.zig",
+        "test/conformance_test.zig",
+        "test/indexed_filtering_test.zig",
     };
     inline for (test_files) |test_file| {
         const file_test = b.addTest(.{
