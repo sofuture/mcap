@@ -11,6 +11,8 @@ site/
 .pnp.*
 .yarn/*
 *.tgz
+zig-out
+.zig-cache
 
 *.db3-shm
 *.db3-wal
